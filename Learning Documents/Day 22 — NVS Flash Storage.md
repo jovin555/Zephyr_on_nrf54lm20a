@@ -2,7 +2,8 @@
 
 ## Goal
 Use Zephyr's NVS (Non-Volatile Storage) subsystem to persist configuration
-and state data across power cycles in the nRF52840's internal flash.
+and state data across power cycles in the nRF54LM20A's internal flash
+(2036 KiB flash / 511 KiB RAM on the `cpuapp` target).
 
 ## What you will learn
 - What NVS is and how it differs from raw flash writes
@@ -127,7 +128,7 @@ NVS is the simplest way to do this in Zephyr without a file system.
 3. Combine with the Shell (Day 13): add `config save` and `config load` commands.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-06-06_NVS_Flash_Storage](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-06-06_NVS_Flash_Storage)
+View the complete source code on GitHub: [src/day22_NVS_Flash_Storage](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day22_NVS_Flash_Storage)
 
 ## Next topic
 Tomorrow we explore work queues and kernel timers for deferred and periodic tasks.

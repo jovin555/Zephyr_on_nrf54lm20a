@@ -1,7 +1,7 @@
 # Day 12 — CBOR Encoding over USB
 
 ## Goal
-Use the CBOR (Concise Binary Object Representation) format to encode structured sensor data on the nRF52840 and transmit it over the USB CDC-ACM virtual serial port established in Day 11.
+Use the CBOR (Concise Binary Object Representation) format to encode structured sensor data on the nRF54LM20A and transmit it over the USB CDC-ACM virtual serial port established in Day 11.
 
 ## What you will learn
 - What CBOR is and why it is used in embedded systems
@@ -87,7 +87,7 @@ CBOR is the encoding of choice for CoAP, SenML, SUIT firmware updates, and many 
 3. Extend to an array of 5 historical readings inside the same CBOR packet.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-27_CBOR_over_USB](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-27_CBOR_over_USB)
+View the complete source code on GitHub: [src/day12_CBOR_over_USB](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day12_CBOR_over_USB)
 
 ## Next topic
 Tomorrow we explore the Zephyr Shell subsystem to build an interactive command-line interface over UART or USB.

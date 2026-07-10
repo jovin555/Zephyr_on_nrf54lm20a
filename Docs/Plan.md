@@ -13,7 +13,7 @@ The biggest pitfall when using LLMs for Zephyr is **stale context**. Zephyr upda
 Before writing code, create a master context file in your project root called `CLAUDE.md` or `ZEPHYR_CONTEXT.md`. This forces Claude to stay anchored to your exact environment setup.
 
 * **Specify your exact Zephyr version** (e.g., Zephyr v3.7.0 via nRF Connect SDK v2.7.0).
-* **Define your target hardware board target** (e.g., `nrf52840dk_nrf52840` or `native_sim`).
+* **Define your target hardware board target** (e.g., `nrf54lm20dk/nrf54lm20a/cpuapp` or `native_sim`).
 * **List your toolchain** (e.g., West, Ninja, GCC).
 
 ### 2. Supply the Device Tree
@@ -30,7 +30,7 @@ Zephyr applications require rigid boilerplate configurations split across multip
 
 Ask Claude to generate the minimal build skeleton first.
 
-> *"I am targeting the `nrf52840dk_nrf52840` board on Zephyr v3.7. Provide a minimal `CMakeLists.txt` and a `prj.conf` that only enables basic logging (`CONFIG_LOG=y`)."*
+> *"I am targeting the `nrf54lm20dk/nrf54lm20a/cpuapp` board on Zephyr v4.x. Provide a minimal `CMakeLists.txt` and a `prj.conf` that only enables basic logging (`CONFIG_LOG=y`)."*
 
 ### Step 2: The Hardware Configuration
 

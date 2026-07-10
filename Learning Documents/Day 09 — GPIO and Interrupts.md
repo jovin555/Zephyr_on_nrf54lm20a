@@ -44,9 +44,9 @@ gpio_init_callback(&btn_cb, btn_handler, BIT(btn.pin));
 gpio_add_callback(btn.port, &btn_cb);
 ```
 
-### nRF52840 DK aliases
-- `led0` through `led3` — onboard LEDs
-- `sw0` through `sw3` — onboard buttons
+### nRF54LM20 DK aliases
+- `led0` through `led3` — onboard LEDs (`led0` is `&gpio1 22 GPIO_ACTIVE_HIGH`)
+- `sw0` through `sw3` — onboard buttons (`sw0` is `&gpio1 26 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)`)
 
 ## Why this matters
 GPIO is the foundation of hardware interaction. LEDs, buttons, relays, and many sensors are wired directly to GPIO pins. Interrupts let you respond instantly without polling.
@@ -57,7 +57,7 @@ GPIO is the foundation of hardware interaction. LEDs, buttons, relays, and many 
 3. Use an interrupt on `sw0` to toggle `led0` on each press.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-24_GPIO_and_Interrupts](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-24_GPIO_and_Interrupts)
+View the complete source code on GitHub: [src/day09_GPIO_and_Interrupts](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day09_GPIO_and_Interrupts)
 
 ## Next topic
 Tomorrow we learn how to define a custom PCB as a Zephyr board target.

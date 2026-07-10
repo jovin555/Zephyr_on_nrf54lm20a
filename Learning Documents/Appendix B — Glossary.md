@@ -5,8 +5,8 @@ Key terms used throughout the course.
 ---
 
 **ADC** — Analog-to-Digital Converter. Converts a voltage on a GPIO pin to a
-digital value. Used in Day 20 to read battery voltage via the nRF52840's
-built-in SAADC peripheral.
+digital value. Used in Day 20 to read battery voltage via the nRF54LM20A's
+built-in SAADC peripheral (up to 14-bit resolution with oversampling).
 
 **BLE** — Bluetooth Low Energy. A short-range wireless protocol optimised for
 battery-powered devices. Used in Days 17, 18, and 26.
@@ -16,7 +16,7 @@ format used in Days 12 and 16 to serialise sensor data compactly over USB
 CDC-ACM.
 
 **CDC-ACM** — USB Communications Device Class – Abstract Control Model. The USB
-class that makes the nRF52840 appear as a virtual serial port (`/dev/ttyACM0`)
+class that makes the nRF54LM20A appear as a virtual serial port (`/dev/ttyACM0`)
 on the host PC. Used in Days 11–13, 15–16.
 
 **DTS / Device Tree Source** — A hardware description file (`.dts` / `.overlay`)
@@ -52,13 +52,13 @@ brightness) by varying the duty cycle of a digital signal. Used in Day 21.
 
 **SDK** — Software Development Kit. Here: the Zephyr SDK (version 1.0.1), which
 bundles the ARM GCC toolchain, OpenOCD, and J-Link tools required to compile and
-flash nRF52840 firmware.
+flash nRF54LM20A firmware.
 
 **SPI** — Serial Peripheral Interface. A four-wire full-duplex bus (MOSI, MISO,
 SCK, CS) for high-speed peripherals such as flash memory. Used in Day 19 with
 the W25Q SPI flash.
 
-**System OFF** — The deepest power state on the nRF52840. The CPU is fully
+**System OFF** — The deepest power state on the nRF54LM20A. The CPU is fully
 stopped and RAM is not retained. Quiescent current is typically 0.4–0.7 µA.
 Wake is via GPIO edge or reset. Used in Day 24 and the capstone (Day 27).
 

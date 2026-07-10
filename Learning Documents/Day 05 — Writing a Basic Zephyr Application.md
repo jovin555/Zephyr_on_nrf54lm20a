@@ -27,7 +27,7 @@ This is the core of application development: writing code that interacts with th
 3. Use `k_sleep()` and `printk()` to observe behavior.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-20_Basic_Zephyr_Application](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-20_Basic_Zephyr_Application)
+View the complete source code on GitHub: [src/day05_Basic_Zephyr_Application](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day05_Basic_Zephyr_Application)
 
 ## Next topic
 Tomorrow, we will learn how to use Zephyr drivers and device binding properly.

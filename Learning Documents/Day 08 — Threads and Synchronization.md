@@ -56,7 +56,7 @@ Almost every real embedded application uses multiple threads: one for sensors, o
 3. Pass an integer counter from a producer thread to a consumer thread via `k_msgq`.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-23_Threads_and_Synchronization](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-23_Threads_and_Synchronization)
+View the complete source code on GitHub: [src/day08_Threads_and_Synchronization](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day08_Threads_and_Synchronization)
 
 ## Next topic
 Tomorrow we explore GPIO configuration and interrupt-driven input handling.

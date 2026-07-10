@@ -86,7 +86,7 @@ A shell interface is invaluable for calibration, diagnostics, and field testing.
 3. Add a `read temp` subcommand that prints a simulated temperature value.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-28_Zephyr_Shell](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-28_Zephyr_Shell)
+View the complete source code on GitHub: [src/day13_Zephyr_Shell](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day13_Zephyr_Shell)
 
 ## Next topic
 Tomorrow we read data from a real I2C sensor and log it using everything learned so far.

@@ -76,7 +76,7 @@ descriptors.
 4. Switch to `accel range 4` mid-stream and confirm the mg values change scale.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-31_KXTJ3_CBOR_USB](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-31_KXTJ3_CBOR_USB)
+View the complete source code on GitHub: [src/day16_KXTJ3_CBOR_USB](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day16_KXTJ3_CBOR_USB)
 
 ## Next topic
 Future topics: BLE peripheral advertising sensor data, MCUboot OTA updates,

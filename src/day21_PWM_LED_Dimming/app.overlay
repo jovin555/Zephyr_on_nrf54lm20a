@@ -1,0 +1,33 @@
+/*
+ * PWM output on LED1 of the nRF54LM20 DK.
+ * The pin below is a placeholder — check the DK pinout and update
+ * pwm0_default to target the correct GPIO for LED1 on your board.
+ */
+/ {
+	pwmleds {
+		compatible = "pwm-leds";
+		pwm_led0: pwm_led_0 {
+			pwms = <&pwm0 0 PWM_MSEC(20) PWM_POLARITY_INVERTED>;
+			label = "PWM LED";
+		};
+	};
+
+	aliases {
+		pwm-led0 = &pwm_led0;
+	};
+};
+
+&pwm0 {
+	status = "okay";
+	pinctrl-0 = <&pwm0_default>;
+	pinctrl-names = "default";
+};
+
+&pinctrl {
+	pwm0_default: pwm0_default {
+		group1 {
+			/* Placeholder pin — update to match LED1 on the nRF54LM20 DK (active-low, hence INVERTED) */
+			psels = <NRF_PSEL(PWM_OUT0, 0, 13)>;
+		};
+	};
+};

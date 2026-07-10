@@ -1,0 +1,16 @@
+/*
+ * Wire BME280:
+ *   VCC  -> 3.3V
+ *   GND  -> GND
+ *   SDA  -> i2c21 SDA (update to match your nRF54LM20 DK pinout)
+ *   SCL  -> i2c21 SCL (update to match your nRF54LM20 DK pinout)
+ *
+ * If your module uses address 0x77 (SDO pulled high), change reg to <0x77>.
+ */
+&i2c21 {
+	bme280@76 {
+		compatible = "bosch,bme280";
+		reg = <0x76>;
+		label = "BME280";
+	};
+};

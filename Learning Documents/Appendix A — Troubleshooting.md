@@ -1,7 +1,7 @@
 # Appendix A — Troubleshooting
 
 Common build and runtime errors encountered when working with Zephyr 4.x on
-the nRF52840 DK, with their causes and fixes.
+the nRF54LM20 DK, with their causes and fixes.
 
 ---
 
@@ -31,20 +31,20 @@ pip install west
 **Cause:** Virtual environment not activated.
 **Fix:**
 ```bash
-source /home/jovin/workspace/My-Zephyr-project/myworkspace/.venv/bin/activate
+source /home/jovin/workspace/Zephyr_on_nrf54lm20a/myworkspace/.venv/bin/activate
 ```
 
 ### `ZEPHYR_BASE is not set`
 **Cause:** `ZEPHYR_BASE` environment variable missing from the current shell.
 **Fix:**
 ```bash
-export ZEPHYR_BASE=/home/jovin/workspace/My-Zephyr-project/myworkspace/zephyr
+export ZEPHYR_BASE=/home/jovin/workspace/Zephyr_on_nrf54lm20a/myworkspace/zephyr
 ```
 
 ### `DT_NODELABEL(...) node does not exist`
 **Cause:** The device tree label does not match the board's `.dts` file.
-**Fix:** Check `zephyr/boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts` for the
-correct node label. Use a `.overlay` file to add or override nodes in your app.
+**Fix:** Check `zephyr/boards/nordic/nrf54lm20dk/nrf54lm20dk_nrf54lm20a_cpuapp.dts`
+for the correct node label. Use a `.overlay` file to add or override nodes in your app.
 
 ### `undefined reference to 'bt_enable'`
 **Cause:** `CONFIG_BT=y` not set in `prj.conf`.
@@ -59,8 +59,8 @@ BLE minimum: `CONFIG_BT=y` plus `CONFIG_BT_PERIPHERAL=y` or `CONFIG_BT_CENTRAL=y
 
 1. `CONFIG_COMMON_LIBC_MALLOC_ARENA_SIZE=-1` (the default) tells Zephyr to use
    all remaining RAM for the libc malloc heap. On Zephyr 4.4.x the "remaining
-   RAM" calculation overshoots the 256 KB boundary by a few bytes, causing
-   `sys_heap_init` to write its tail chunk past `0x20040000` — a bus fault.
+   RAM" calculation overshoots the 511 KiB boundary by a few bytes, causing
+   `sys_heap_init` to write its tail chunk past `0x2007FC00` — a bus fault.
 
 2. `void main(void)` is invalid in Zephyr 4.x — `main()` must return `int`.
    Using `void` can corrupt the stack on return.
@@ -121,8 +121,9 @@ Check logs for "Stack sentinel violated" or per-thread stack usage output.
 **Cause:** I2C address mismatch or SDA/SCL wiring error.
 **Fix:**
 1. Verify the sensor's I2C address in the overlay (e.g., `reg = <0x0e>` for KXTJ3).
-2. Check wiring: SDA → P0.26, SCL → P0.27 on the nRF52840 DK.
-3. Use a logic analyser or the Zephyr shell `i2c scan i2c@40003000` to detect the sensor.
+2. Check wiring: SDA → P0.26, SCL → P0.27 on the nRF54LM20 DK (confirm against
+   your DK's pinout — instance label is `i2c21` on this SoC family).
+3. Use a logic analyser or the Zephyr shell `i2c scan i2c21` to detect the sensor.
 
 ### BLE not advertising — no device in nRF Connect
 **Cause:** `bt_enable` or `bt_le_adv_start` returned an error, or

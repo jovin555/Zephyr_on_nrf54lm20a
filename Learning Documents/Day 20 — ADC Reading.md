@@ -1,8 +1,9 @@
 # Day 20 — ADC Reading
 
 ## Goal
-Use the nRF52840's built-in 12-bit SAR ADC (SAADC) to read an analog voltage,
-convert it to millivolts, and log the result periodically.
+Use the nRF54LM20A's built-in SAADC (SAR ADC) — supporting up to 14-bit
+resolution with oversampling — to read an analog voltage, convert it to
+millivolts, and log the result periodically.
 
 ## What you will learn
 - How to declare an ADC channel in the Device Tree
@@ -12,14 +13,15 @@ convert it to millivolts, and log the result periodically.
 - Practical uses: battery monitoring, potentiometer, analog sensor
 
 ## Overview
-The nRF52840 SAADC has 8 channels, 8/10/12-bit resolution, configurable
-gain and reference. Zephyr abstracts this through the `adc_` API.
+The nRF54LM20A SAADC has 8 channels, 8/10/12-bit resolution natively and up
+to 14-bit with oversampling enabled, configurable gain and reference. Zephyr
+abstracts this through the `adc_` API.
 
 ### app.overlay
 ```dts
 / {
     zephyr,user {
-        /* AIN0 maps to P0.02 on nRF52840 */
+        /* AIN0 maps to P0.02 on nRF54LM20A (confirm against your DK's pinout) */
         io-channels = <&adc 0>;
     };
 };
@@ -71,7 +73,7 @@ void read_adc(void)
 }
 ```
 
-### nRF52840 SAADC AIN mapping
+### nRF54LM20A SAADC AIN mapping
 | AIN  | GPIO  | Notes |
 |------|-------|-------|
 | AIN0 | P0.02 | Also used for UART RTS on DK — use with care |
@@ -102,7 +104,7 @@ settings prevents measurement errors.
 3. Average 8 consecutive readings to reduce noise.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-06-04_ADC_Reading](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-06-04_ADC_Reading)
+View the complete source code on GitHub: [src/day20_ADC_Reading](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day20_ADC_Reading)
 
 ## Next topic
 Tomorrow we use PWM to smoothly dim an LED and control servo position.

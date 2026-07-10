@@ -23,7 +23,7 @@ compiler to turn your C source and the Zephyr kernel into ARM machine code.
 ```
 ~/zephyr-sdk-1.0.1/
 ├── gnu/                        ← cross-compilers for every supported architecture
-│   ├── arm-zephyr-eabi/        ← the one used for nRF52840 (Cortex-M4)
+│   ├── arm-zephyr-eabi/        ← the one used for nRF54LM20A (Cortex-M33)
 │   │   └── bin/
 │   │       ├── arm-zephyr-eabi-gcc       ← C compiler
 │   │       ├── arm-zephyr-eabi-g++       ← C++ compiler
@@ -45,8 +45,9 @@ compiler to turn your C source and the Zephyr kernel into ARM machine code.
 
 ### The ARM cross-compiler: `arm-zephyr-eabi-gcc`
 
-Your host PC runs x86-64 Linux. The nRF52840 is an ARM Cortex-M4. Code
-compiled for x86-64 will not run on ARM — the instruction sets are different.
+Your host PC runs x86-64 Linux. The nRF54LM20A is an ARM Cortex-M33 (running
+at 128 MHz, alongside a RISC-V "FLPR" coprocessor not used in this course).
+Code compiled for x86-64 will not run on ARM — the instruction sets are different.
 A **cross-compiler** runs on x86-64 but produces ARM machine code.
 
 `arm-zephyr-eabi-gcc` is GCC 14.3.0 configured as an ARM cross-compiler.
@@ -75,8 +76,13 @@ targets the same ARM EABI.
 ### Flash-time tools (used by `west flash`)
 
 `west flash` calls **J-Link** (Nordic's on-board debugger chip on the DK)
-to write `zephyr.hex` to the nRF52840's internal flash. The SDK sets up the
+to write `zephyr.hex` to the nRF54LM20A's internal flash. The SDK sets up the
 path to `JLinkExe` via the CMake modules in `cmake/`.
+
+> Note: this course intentionally builds the secure `cpuapp` image for the
+> nRF54LM20 DK and does not use TF-M or the `/ns` non-secure split, even
+> though the chip's ARMv8-M TrustZone-M security (Memory Privilege
+> Controller) is available.
 
 ### Why version 1.0.1?
 Zephyr's CMake build system checks the SDK version at configure time:

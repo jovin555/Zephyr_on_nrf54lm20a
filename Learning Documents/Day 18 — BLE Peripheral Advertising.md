@@ -1,7 +1,7 @@
 # Day 18 — BLE Peripheral Advertising
 
 ## Goal
-Set up the nRF52840 as a Bluetooth Low Energy (BLE) peripheral that advertises
+Set up the nRF54LM20A as a Bluetooth Low Energy (BLE) peripheral that advertises
 a device name and a custom manufacturer data payload, connectable by a phone or PC.
 
 ## What you will learn
@@ -13,7 +13,7 @@ a device name and a custom manufacturer data payload, connectable by a phone or 
 
 ## Overview
 BLE advertising is the mechanism by which a peripheral announces its presence.
-The nRF52840 has a built-in radio that Zephyr drives through the `bt_` API.
+The nRF54LM20A has a built-in radio that Zephyr drives through the `bt_` API.
 No external hardware is required — just the SoC and a power supply.
 
 ### prj.conf
@@ -82,7 +82,7 @@ add GATT services to expose data to connected clients.
    each time the device boots (combine with NVS from Day 22).
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-06-02_BLE_Peripheral_Advertising](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-06-02_BLE_Peripheral_Advertising)
+View the complete source code on GitHub: [src/day18_BLE_Peripheral_Advertising](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day18_BLE_Peripheral_Advertising)
 
 ## Next topic
 Tomorrow we look at SPI communication to interface with external peripherals.

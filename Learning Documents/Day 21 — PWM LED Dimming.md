@@ -40,7 +40,7 @@ eye and motor cannot follow individual pulses — they perceive an average.
 &pinctrl {
     pwm0_default: pwm0_default {
         group1 {
-            /* LED1 on nRF52840 DK = P0.13 */
+            /* LED1 on nRF54LM20 DK = P0.13 (confirm against your DK's pinout) */
             psels = <NRF_PSEL(PWM_OUT0, 0, 13)>;
         };
     };
@@ -110,7 +110,7 @@ means you change a pin number in the overlay, not in the application code.
 3. Wire a buzzer to a PWM pin and play a 1 kHz tone.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-06-05_PWM_LED_Dimming](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-06-05_PWM_LED_Dimming)
+View the complete source code on GitHub: [src/day21_PWM_LED_Dimming](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day21_PWM_LED_Dimming)
 
 ## Next topic
 Tomorrow we store configuration data in internal flash using Zephyr's NVS.

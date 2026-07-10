@@ -14,7 +14,7 @@ Zephyr provides a device model where peripherals are exposed as `struct device` 
 
 ### Driver access patterns
 - `device_get_binding("UART_0")` for named devices
-- `DEVICE_DT_GET(DT_NODELABEL(uart0))` for Device Tree-based access
+- `DEVICE_DT_GET(DT_NODELABEL(uart20))` for Device Tree-based access
 - `device_is_ready(dev)` to verify the device
 
 ### Example workflow
@@ -31,7 +31,7 @@ Correct device binding ensures your code works with the actual hardware and is p
 3. Explore a sample driver API such as sensor, PWM, or I2C.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-21_Zephyr_Drivers_and_Binding](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-21_Zephyr_Drivers_and_Binding)
+View the complete source code on GitHub: [src/day06_Zephyr_Drivers_and_Binding](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day06_Zephyr_Drivers_and_Binding)
 
 ## Next topic
 Tomorrow, we will cover debugging and testing Zephyr applications.

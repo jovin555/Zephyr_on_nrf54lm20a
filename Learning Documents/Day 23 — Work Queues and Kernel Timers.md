@@ -104,8 +104,8 @@ build responsive, non-blocking firmware without complex thread management.
 3. Create a dedicated work queue and move heavy logging there.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-06-07_Work_Queues_and_Timers](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-06-07_Work_Queues_and_Timers)
+View the complete source code on GitHub: [src/day23_Work_Queues_and_Timers](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day23_Work_Queues_and_Timers)
 
 ## Next topic
-Tomorrow we configure Zephyr's power management to put the nRF52840 into
+Tomorrow we configure Zephyr's power management to put the nRF54LM20A into
 low-power sleep between work items.

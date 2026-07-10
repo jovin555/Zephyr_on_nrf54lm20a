@@ -46,9 +46,9 @@ static void enter_system_off(void)
     LOG_INF("Entering System OFF");
     k_sleep(K_MSEC(100));   /* flush log backend */
     pm_state_force(0u, &(struct pm_state_info){PM_STATE_SOFT_OFF, 0, 0});
-    /* Configure GPIO wake source (button sw0 = P0.11 on nRF52840 DK) */
-    const struct device *gpio = DEVICE_DT_GET(DT_NODELABEL(gpio0));
-    gpio_pin_interrupt_configure(gpio, 11, GPIO_INT_LEVEL_LOW);
+    /* Configure GPIO wake source (button sw0 = P1.26 on nRF54LM20 DK) */
+    const struct device *gpio = DEVICE_DT_GET(DT_NODELABEL(gpio1));
+    gpio_pin_interrupt_configure(gpio, 26, GPIO_INT_LEVEL_LOW);
     k_sleep(K_FOREVER);   /* does not return */
 }
 ```
@@ -101,7 +101,7 @@ a year without a recharge.
 5. Calculate expected battery life: CR2032 capacity ÷ average current over one 60-second cycle.
 
 ## Example folder
-View the complete source code on GitHub: [src/capstone_wireless_sensor_node](https://github.com/jovin555/My-Zephyr-project/tree/master/src/capstone_wireless_sensor_node)
+View the complete source code on GitHub: [src/day25_27_Capstone_Wireless_Sensor_Node](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day25_27_Capstone_Wireless_Sensor_Node)
 
 ## Next topic
 You have now completed the full 27-day course. Advanced topics for further study:

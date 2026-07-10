@@ -27,7 +27,7 @@ Correct configuration helps reduce firmware size, avoid conflicts, and enable th
 3. Try enabling and disabling a feature to see how it affects compile output.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-19_Kconfig_prj_conf](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-19_Kconfig_prj_conf)
+View the complete source code on GitHub: [src/day04_Kconfig_prj_conf](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day04_Kconfig_prj_conf)
 
 ## Next topic
 Tomorrow, we will write a basic Zephyr application with main loop and device initialization.

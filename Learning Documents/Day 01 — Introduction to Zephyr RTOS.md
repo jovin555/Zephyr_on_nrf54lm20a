@@ -28,7 +28,7 @@ Understanding these concepts helps you read Zephyr examples, choose the right bo
 3. Make a list of one board and one feature you want to explore next.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-16_Introduction_to_Zephyr_RTOS](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-16_Introduction_to_Zephyr_RTOS)
+View the complete source code on GitHub: [src/day01_Introduction_to_Zephyr_RTOS](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day01_Introduction_to_Zephyr_RTOS)
 
 ## Next topic
 Tomorrow, we will explore Zephyr project structure and the build system in depth.

@@ -38,18 +38,18 @@ Bit 3: GSEL0 — range select LSB
   00 = ±2g, 01 = ±4g, 10 = ±8g (14-bit), 11 = ±8g
 ```
 
-## Hardware wiring (nRF52840 DK)
-| KXTJ3-1057 pin | nRF52840 DK pin |
-|----------------|-----------------|
-| VDD            | 3.3V            |
-| GND            | GND             |
-| SDA            | P0.26           |
-| SCL            | P0.27           |
-| ADDR           | GND (→ 0x0E)    |
+## Hardware wiring (nRF54LM20 DK)
+| KXTJ3-1057 pin | nRF54LM20 DK pin        |
+|----------------|-------------------------|
+| VDD            | 3.3V                    |
+| GND            | GND                     |
+| SDA            | i2c21 SDA (update to match your DK pinout) |
+| SCL            | i2c21 SCL (update to match your DK pinout) |
+| ADDR           | GND (→ 0x0E)            |
 
 ## Project structure
 ```
-2026-05-30_KXTJ3_Accel_USB_Shell/
+day15_KXTJ3_Accel_USB_Shell/
 ├── CMakeLists.txt
 ├── prj.conf
 ├── app.overlay
@@ -100,7 +100,7 @@ Many sensors used in production products are not supported by Zephyr's upstream 
 4. Extend `accel stream` to also encode data as CBOR (combine with Day 12).
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-30_KXTJ3_Accel_USB_Shell](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-30_KXTJ3_Accel_USB_Shell)
+View the complete source code on GitHub: [src/day15_KXTJ3_Accel_USB_Shell](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day15_KXTJ3_Accel_USB_Shell)
 
 ## Next topic
 Future topics: BLE peripheral advertising, MCUboot firmware updates, low-power sleep modes.

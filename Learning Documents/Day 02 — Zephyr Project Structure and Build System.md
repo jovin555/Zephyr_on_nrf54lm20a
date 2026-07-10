@@ -32,7 +32,7 @@ Knowing the build structure helps you create valid Zephyr apps and troubleshoot 
 3. Open the generated `build/zephyr/zephyr.elf` or build log to inspect compile steps.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-17_Zephyr_Project_Structure](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-17_Zephyr_Project_Structure)
+View the complete source code on GitHub: [src/day02_Zephyr_Project_Structure](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day02_Zephyr_Project_Structure)
 
 ## Next topic
 Tomorrow, we will cover Device Tree basics and how Zephyr maps hardware in software.

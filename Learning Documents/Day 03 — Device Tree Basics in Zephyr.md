@@ -33,7 +33,7 @@ Device Tree allows portable hardware code, so the same application can run on di
 3. Write a tiny `main.c` that fetches the device with `DEVICE_DT_GET`.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-18_Device_Tree_Basics](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-18_Device_Tree_Basics)
+View the complete source code on GitHub: [src/day03_Device_Tree_Basics](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day03_Device_Tree_Basics)
 
 ## Next topic
 Tomorrow, we will study Kconfig and `prj.conf` configuration in Zephyr.

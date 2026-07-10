@@ -1,7 +1,7 @@
 # Day 24 — Power Management and Sleep
 
 ## Goal
-Configure Zephyr's power management subsystem to put the nRF52840 into
+Configure Zephyr's power management subsystem to put the nRF54LM20A into
 low-power sleep states between tasks, dramatically reducing current consumption.
 
 ## What you will learn
@@ -9,10 +9,10 @@ low-power sleep states between tasks, dramatically reducing current consumption.
 - How to enable automatic idle sleep with `CONFIG_PM`
 - How to use `k_sleep` and `k_msleep` to hint the kernel to sleep
 - How to measure current draw with and without PM enabled
-- How to use the nRF52840's System OFF mode for ultra-low power
+- How to use the nRF54LM20A's System OFF mode for ultra-low power
 
 ## Overview
-The nRF52840 has several power states:
+The nRF54LM20A has several power states:
 | State | Current | Wake source |
 |-------|---------|-------------|
 | Active (CPU running) | ~4 mA | — |
@@ -70,7 +70,7 @@ void enter_system_off(void)
 1. Read + process accelerometer data
 2. Configure KXTJ3 wake-on-motion interrupt
 3. Enter System OFF sleep
-4. KXTJ3 INT pin goes high → nRF52840 resets
+4. KXTJ3 INT pin goes high → nRF54LM20A resets
 5. main() runs again → read + process → sleep
 ```
 
@@ -100,7 +100,7 @@ Battery life is a critical spec for wearables and IoT sensors. A coin cell
    and boot-counts (NVS from Day 22) increments on each wake.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-06-08_Power_Management_Sleep](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-06-08_Power_Management_Sleep)
+View the complete source code on GitHub: [src/day24_Power_Management_Sleep](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day24_Power_Management_Sleep)
 
 ## Next topic
 You now have all the core Zephyr building blocks. Advanced topics:

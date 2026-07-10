@@ -1,0 +1,3 @@
+config BOARD_MY_CUSTOM_BOARD
+	bool "My Custom nRF54LM20A Board"
+	select SOC_NRF54LM20A

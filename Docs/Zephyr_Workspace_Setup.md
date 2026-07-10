@@ -9,7 +9,7 @@ Setup steps for the latest Zephyr inside `myworkspace/` using Python 3.12.
 ## Step 1 — Create a virtual environment with west
 
 ```bash
-cd /home/jovin/workspace/My-Zephyr-project/myworkspace
+cd /home/jovin/workspace/Zephyr_on_nrf54lm20a/myworkspace
 python3.12 -m venv .venv
 source .venv/bin/activate
 pip install west
@@ -37,7 +37,7 @@ pip install -r zephyr/scripts/requirements.txt
 
 ---
 
-## Step 4 — Install the Zephyr SDK (ARM toolchain for nRF52840)
+## Step 4 — Install the Zephyr SDK (ARM toolchain for nRF54LM20A)
 
 Check if the SDK is already installed first:
 ```bash
@@ -62,15 +62,15 @@ cd zephyr-sdk-1.0.1
 Run these commands at the start of every new terminal session:
 
 ```bash
-source /home/jovin/workspace/My-Zephyr-project/myworkspace/.venv/bin/activate
-export ZEPHYR_BASE=/home/jovin/workspace/My-Zephyr-project/myworkspace/zephyr
+source /home/jovin/workspace/Zephyr_on_nrf54lm20a/myworkspace/.venv/bin/activate
+export ZEPHYR_BASE=/home/jovin/workspace/Zephyr_on_nrf54lm20a/myworkspace/zephyr
 ```
 
 Then navigate to any project and build:
 
 ```bash
-cd /home/jovin/workspace/My-Zephyr-project/src/2026-05-16_Introduction_to_Zephyr_RTOS
-west build -b nrf52840dk/nrf52840
+cd /home/jovin/workspace/Zephyr_on_nrf54lm20a/src/day01_Introduction_to_Zephyr_RTOS
+west build -b nrf54lm20dk/nrf54lm20a/cpuapp
 ```
 
 Flash to the board:
@@ -83,8 +83,8 @@ west flash
 ## Quick reference — session setup (copy-paste)
 
 ```bash
-source /home/jovin/workspace/My-Zephyr-project/myworkspace/.venv/bin/activate
-export ZEPHYR_BASE=/home/jovin/workspace/My-Zephyr-project/myworkspace/zephyr
+source /home/jovin/workspace/Zephyr_on_nrf54lm20a/myworkspace/.venv/bin/activate
+export ZEPHYR_BASE=/home/jovin/workspace/Zephyr_on_nrf54lm20a/myworkspace/zephyr
 ```
 
 ---

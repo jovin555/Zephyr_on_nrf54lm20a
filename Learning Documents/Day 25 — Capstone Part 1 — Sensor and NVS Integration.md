@@ -129,7 +129,7 @@ and safety (detect abnormal reset loops).
 4. Add a fourth NVS key to store the minimum temperature ever recorded.
 
 ## Example folder
-View the complete source code on GitHub: [src/capstone_wireless_sensor_node](https://github.com/jovin555/My-Zephyr-project/tree/master/src/capstone_wireless_sensor_node)
+View the complete source code on GitHub: [src/day25_27_Capstone_Wireless_Sensor_Node](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day25_27_Capstone_Wireless_Sensor_Node)
 
 ## Next topic
 Day 26 adds a BLE GATT environmental service to broadcast the sensor readings

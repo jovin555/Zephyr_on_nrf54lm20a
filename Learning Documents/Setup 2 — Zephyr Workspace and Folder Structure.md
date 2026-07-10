@@ -52,9 +52,9 @@ zephyr/
 │   └── arm/            ← Cortex-M startup code, exception handlers, MPU
 ├── boards/             ← Board definitions (DTS + Kconfig + defconfig)
 │   └── nordic/
-│       └── nrf52840dk/ ← The nRF52840 DK you use in this course
-│           ├── nrf52840dk_nrf52840.dts       ← hardware description
-│           ├── nrf52840dk_nrf52840_defconfig ← default Kconfig options
+│       └── nrf54lm20dk/ ← The nRF54LM20 DK you use in this course
+│           ├── nrf54lm20dk_nrf54lm20a_cpuapp.dts       ← hardware description
+│           ├── nrf54lm20dk_nrf54lm20a_cpuapp_defconfig ← default Kconfig options
 │           └── board.cmake                   ← how to flash this board
 ├── drivers/            ← Peripheral drivers (GPIO, I2C, SPI, UART, BLE, ...)
 │   ├── gpio/
@@ -62,7 +62,7 @@ zephyr/
 │   ├── sensor/         ← Sensor framework drivers (BME280 lives here)
 │   └── bluetooth/
 ├── dts/                ← Device Tree includes and bindings
-│   ├── arm/nordic/     ← nRF52840 SoC DTS (peripheral base addresses, IRQs)
+│   ├── arm/nordic/     ← nRF54LM20A SoC DTS (peripheral base addresses, IRQs)
 │   └── bindings/       ← YAML files describing each compatible= string
 ├── include/            ← Public API headers your application #includes
 │   └── zephyr/
@@ -82,7 +82,7 @@ zephyr/
 │   ├── bluetooth/      ← BLE peripheral, central, beacon examples
 │   └── drivers/        ← GPIO, I2C, SPI, ADC sample apps
 ├── scripts/            ← Python tools (west extensions, DTS scripts, runners)
-├── soc/                ← SoC-level definitions (nRF52840 clock, power, pinctrl)
+├── soc/                ← SoC-level definitions (nRF54LM20A clock, power, pinctrl)
 ├── cmake/              ← CMake modules (FindZephyr-sdk, toolchain selection)
 ├── Kconfig             ← Root Kconfig file (entry point for menuconfig)
 ├── CMakeLists.txt      ← Root CMake (included by every app's build)
@@ -93,7 +93,7 @@ zephyr/
 
 | Folder | When you use it |
 |--------|----------------|
-| `boards/nordic/nrf52840dk/` | Reading the board DTS to understand pin mappings |
+| `boards/nordic/nrf54lm20dk/` | Reading the board DTS to understand pin mappings |
 | `drivers/sensor/bme280/` | Reading driver source to understand the sensor API |
 | `include/zephyr/` | Following `#include` paths to find function signatures |
 | `dts/bindings/` | Reading YAML to understand which `compatible=` strings exist |
@@ -143,7 +143,7 @@ to read the init code. When a DTS binding is unclear, you open
 Reading Zephyr source is a core skill — it is well-written and well-commented.
 
 ## Practice tasks
-1. Open `myworkspace/zephyr/boards/nordic/nrf52840dk/nrf52840dk_nrf52840.dts`
+1. Open `myworkspace/zephyr/boards/nordic/nrf54lm20dk/nrf54lm20dk_nrf54lm20a_cpuapp.dts`
    and find which GPIO pin `led0` is mapped to.
 2. Open `myworkspace/zephyr/include/zephyr/drivers/gpio.h` and read the
    signature of `gpio_pin_configure_dt` — match it to how you use it in Day 9.

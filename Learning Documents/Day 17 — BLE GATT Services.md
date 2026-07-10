@@ -120,7 +120,7 @@ subscribe to your data without a custom app.
 4. Add a **write** characteristic that lets the phone set the accelerometer range.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-06-01_BLE_GATT_Service](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-06-01_BLE_GATT_Service)
+View the complete source code on GitHub: [src/day17_BLE_GATT_Service](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day17_BLE_GATT_Service)
 
 ## Next topic
 Day 18 covers BLE peripheral advertising in depth and handling connect/disconnect events gracefully.

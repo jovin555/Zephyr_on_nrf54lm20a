@@ -27,7 +27,7 @@ Good debugging practices accelerate learning, reduce frustration, and help you u
 3. Review build warnings and fix one configuration or code issue.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-22_Debugging_and_Testing](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-22_Debugging_and_Testing)
+View the complete source code on GitHub: [src/day07_Debugging_and_Testing](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day07_Debugging_and_Testing)
 
 ## Next topic
 After this, you can continue with advanced Zephyr concepts such as Bluetooth, networking, and power management.

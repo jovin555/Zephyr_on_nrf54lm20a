@@ -82,8 +82,8 @@ flash_erase(flash_dev, 0, 4096);              /* erase one sector */
 flash_write(flash_dev, 0, data, sizeof(data));
 ```
 
-### nRF52840 DK SPI wiring (W25Q flash module)
-| Signal | nRF52840 DK pin |
+### nRF54LM20 DK SPI wiring (W25Q flash module)
+| Signal | nRF54LM20 DK pin |
 |--------|----------------|
 | MOSI   | P0.20          |
 | MISO   | P0.21          |
@@ -91,6 +91,9 @@ flash_write(flash_dev, 0, data, sizeof(data));
 | CS     | P0.17          |
 | VCC    | 3.3V           |
 | GND    | GND            |
+
+> **Note:** Confirm these pin numbers against your nRF54LM20 DK's schematic/pinout
+> before wiring — the SPI pin mapping here is illustrative, not DK-verified.
 
 ## Why this matters
 SPI is used for displays, flash memory, sensors (IMUs, barometers), DACs, and
@@ -102,7 +105,7 @@ ADCs. The same `spi_transceive` API works for all of them.
 3. Try increasing the SPI clock frequency and confirm communication stays stable.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-06-03_SPI_Communication](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-06-03_SPI_Communication)
+View the complete source code on GitHub: [src/day19_SPI_Communication](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day19_SPI_Communication)
 
 ## Next topic
-Tomorrow we read analog signals using the nRF52840's built-in ADC.
+Tomorrow we read analog signals using the nRF54LM20A's built-in ADC.

@@ -23,7 +23,7 @@ CONFIG_LOG_DEFAULT_LEVEL=3
 
 ### app.overlay — add sensor to I2C bus
 ```dts
-&i2c0 {
+&i2c21 {
     bme280@76 {
         compatible = "bosch,bme280";
         reg = <0x76>;           /* I2C address — check your sensor datasheet */
@@ -31,6 +31,7 @@ CONFIG_LOG_DEFAULT_LEVEL=3
     };
 };
 ```
+`i2c21` is the general-purpose I2C (TWIM) instance used on the nRF54LM20A — update the wiring to match your nRF54LM20 DK pinout.
 The `@76` suffix and `reg` value must match the sensor's 7-bit I2C address.
 
 ### Reading sensor data
@@ -84,12 +85,12 @@ if (!device_is_ready(bme)) {
 Almost every IoT product reads from sensors. The Zephyr sensor API means you can swap sensor chips by changing the overlay and Kconfig, with zero changes to your application logic.
 
 ## Practice tasks
-1. Wire a BME280 to I2C pins on the nRF52840 DK (P0.26 = SDA, P0.27 = SCL).
+1. Wire a BME280 to the `i2c21` pins on the nRF54LM20 DK (update to match your DK pinout).
 2. Build and flash; confirm temperature readings in the log.
 3. Combine with Day 12: encode the sensor reading as CBOR and send it over USB.
 
 ## Example folder
-View the complete source code on GitHub: [src/2026-05-29_I2C_Sensor_Integration](https://github.com/jovin555/My-Zephyr-project/tree/master/src/2026-05-29_I2C_Sensor_Integration)
+View the complete source code on GitHub: [src/day14_I2C_Sensor_Integration](https://github.com/jovin555/Zephyr_on_nrf54lm20a/tree/main/src/day14_I2C_Sensor_Integration)
 
 ## Next topic
 You now have the core building blocks. Next steps include BLE, power management, firmware updates via SUIT/MCUboot, and production hardening.
